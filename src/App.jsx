@@ -1,5 +1,7 @@
-import Home from './pages/Home'
 import { BrowserRouter, Routes, Route, NavLink } from "react-router-dom";
+import Home from './pages/Home';
+import About from './pages/About';
+import Login from './pages/Login';
 
 const App = () => {
     return (
